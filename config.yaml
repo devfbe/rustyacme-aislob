@@ -1,0 +1,18 @@
+# RustyACME Konfiguration
+server:
+  url: "http://localhost:8000"
+  host: "127.0.0.1"
+  port: 8000
+acme:
+  directory_path: "/acme/directory"
+  new_nonce_path: "/acme/new-nonce"
+  new_account_path: "/acme/new-acct"
+  new_order_path: "/acme/new-order"
+  revoke_cert_path: "/acme/revoke-cert"
+  tos_path: "/tos"
+  cert_path: "/acme/cert"
+  authz_path: "/acme/authz"
+  chall_path: "/acme/chall"
+  finalize_path: "/acme/order/{order_id}/finalize"
+  acme_challenge_path: "/.well-known/acme-challenge"
+  challenge_port: 80  # Validate challenges on port 80 (where certbot standalone listens)

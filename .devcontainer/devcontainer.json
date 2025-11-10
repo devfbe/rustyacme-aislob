@@ -1,0 +1,26 @@
+{
+  "name": "RustyACME Dev",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu", 
+  "features": {
+    "rust": "latest"
+  },
+  "postCreateCommand": "apt-get update && apt-get install -y certbot && echo '127.0.0.1 acmetest.afriserver.de' >> /etc/hosts",
+  "containerEnv": {
+    "HOSTNAME": "acmetest.afriserver.de"
+  },
+  "runArgs": [
+    "--hostname=acmetest.afriserver.de"
+  ],
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+      },
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "ms-python.python",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
